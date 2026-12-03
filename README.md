@@ -41,41 +41,91 @@
 
 ---
 
+
 ## 📌 Featured Projects
 
 <div align="center">
 
-<a href="https://spotify-clone-teal-mu.vercel.app/">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ismail-javaid&repo=spotify-clone&theme=tokyonight" />
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🎵 Spotify Clone
+
+<a href="https://github.com/ismail-javaid/w-d-practice-projects/tree/main/spotify%20clone">
+<img src="https://img.shields.io/badge/Spotify%20Clone-1DB954?style=for-the-badge&logo=spotify&logoColor=white" />
 </a>
 
-<a href="https://pj5-currency-exchanger.vercel.app/">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ismail-javaid&repo=currency-exchanger&theme=tokyonight" />
+<p>A music streaming website built with HTML, CSS and JavaScript.</p>
+
+<a href="YOUR_SPOTIFY_VERCEL_LINK">
+<img src="https://img.shields.io/badge/Live%20Demo-Visit%20Website-blue?style=for-the-badge&logo=vercel" />
 </a>
+
+</td>
+
+<td width="50%" align="center">
+
+### 💱 Currency Exchanger
+
+<a href="https://github.com/ismail-javaid/w-d-practice-projects/tree/main/pj5%20currency%20exchanger">
+<img src="https://img.shields.io/badge/Currency%20Exchanger-2563EB?style=for-the-badge&logo=googlepay&logoColor=white" />
+</a>
+
+<p>A currency converter using JavaScript and exchange rate API.</p>
+
+<a href="https://pj5-currency-exchanger.vercel.app/">
+<img src="https://img.shields.io/badge/Live%20Demo-Visit%20Website-blue?style=for-the-badge&logo=vercel" />
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 🌐 Personal Portfolio
+
+<a href="https://github.com/ismail-javaid/w-d-practice-projects/tree/main/my%20portfolio">
+<img src="https://img.shields.io/badge/Personal%20Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<p>My personal portfolio showcasing my skills and projects.</p>
+
+<a href="https://ismail-javaid-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Live%20Demo-Visit%20Website-blue?style=for-the-badge&logo=vercel" />
+</a>
+
+</td>
+</tr>
+</table>
 
 </div>
 
+
 ### 🌐 More Projects
 
-- 🎵 [Spotify Clone](https://spotify-clone-teal-mu.vercel.app/)
+- 🎵 [Spotify Clone](ismail-spotifyclone.vercel.app/)
 - 💱 [Currency Exchanger](https://pj5-currency-exchanger.vercel.app/)
 - 👨‍💻 [My Portfolio](https://ismail-javaid-portfolio.vercel.app/)
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ismail-javaid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ismail-javaid&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismail-javaid&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismail-javaid&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=ismail-javaid&theme=tokyonight&hide_border=true" />
+<img width="90%" src="https://streak-stats.demolab.com/?user=ismail-javaid&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 ---
 
