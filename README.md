@@ -115,19 +115,21 @@
 
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ismail-javaid&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismail-javaid&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
+<img src="./images/github-stats.svg" width="90%" alt="GitHub Statistics" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=ismail-javaid&theme=tokyonight&hide_border=true" width="90%" alt="GitHub Streak" />
+<img src="./images/languages.svg" width="48%" alt="Top Languages" />
+
+<img src="./images/contributions.svg" width="48%" alt="Contributions" />
 
 </div>
+
 
 
 
