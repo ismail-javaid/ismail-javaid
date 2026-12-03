@@ -50,6 +50,7 @@
 <tr>
 <td width="50%" align="center">
 
+
 ### 🎵 Spotify Clone
 
 <a href="https://github.com/ismail-javaid/w-d-practice-projects/tree/main/spotify%20clone">
@@ -58,13 +59,14 @@
 
 <p>A music streaming website built with HTML, CSS and JavaScript.</p>
 
-<a href="YOUR_SPOTIFY_VERCEL_LINK">
+<a href="https://ismail-spotifyclone.vercel.app/">
 <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Website-blue?style=for-the-badge&logo=vercel" />
 </a>
 
 </td>
 
 <td width="50%" align="center">
+
 
 ### 💱 Currency Exchanger
 
@@ -112,19 +114,21 @@
 ---
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ismail-javaid&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=ismail-javaid&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismail-javaid&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismail-javaid&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com/?user=ismail-javaid&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=ismail-javaid&theme=tokyonight&hide_border=true" width="90%" alt="GitHub Streak" />
 
 </div>
+
 
 
 ---
