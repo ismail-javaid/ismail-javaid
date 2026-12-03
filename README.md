@@ -2,12 +2,12 @@
 <!-- Animated Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Ismail%20Javaid&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%7C%20SMIT%20Student&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Ismail%20Javaid&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20SMIT%20Student&descAlignY=58&animation=fadeIn" width="100%" />
 
 <h2>Hey there! 👋 I'm Ismail Javaid</h2>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Frontend+Web+Developer;Building+Modern+Web+Experiences;Learning+React.js;Turning+Ideas+Into+Reality" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Web+Developer;Building+Modern+Web+Experiences;Learning+React.js;Turning+Ideas+Into+Reality" alt="Typing SVG" />
 </p>
 
 <p>
