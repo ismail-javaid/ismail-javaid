@@ -22,7 +22,7 @@
 
 ## 🚀 About Me
 
-- 👨‍💻 I'm a passionate **Frontend Web Developer**.
+- 👨‍💻 I'm a passionate **Web Developer**.
 - 🎓 Student at **Saylani Mass IT Training (SMIT)**.
 - 🌱 Currently learning **React.js** and improving my development skills.
 - 💻 I enjoy building responsive and user-friendly websites.
